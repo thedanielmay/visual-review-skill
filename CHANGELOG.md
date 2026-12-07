@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.2.2 - 2026-12-07
+
+- The version and tag gate now travels with the repo. `scripts/hooks/pre-commit` runs the agent-tools skills checker, and `scripts/install-hooks.sh` links it into `.git/hooks`, which a clone does not carry. `SKILLS_CHECK` points the hook at a copy of the checker kept elsewhere.
+
 ## 2.2.1 - 2026-11-26
 
 - Numeric ranges in the user's own documents follow their written dash rule. In other documents the en dash stays.

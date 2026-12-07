@@ -98,3 +98,6 @@ skills/visual-review/
 
 See [CHANGELOG.md](CHANGELOG.md) for what changed in each release. The current version is in `.claude-plugin/plugin.json`.
 
+## Hooks
+
+A clone does not carry hooks, so run `scripts/install-hooks.sh` once after cloning. It links `scripts/hooks/pre-commit` into `.git/hooks`, and every commit is then checked by `~/projects/agent-tools/tools/skills-check/check.py`; set `SKILLS_CHECK` if the checker lives somewhere else. It refuses a commit whose `SKILL.md` and `.claude-plugin/plugin.json` versions disagree, and one that ships changes without a matching `vX.Y.Z` tag.
