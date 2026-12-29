@@ -3,7 +3,7 @@ name: visual-review
 description: Use when the user asks to QA, review, proof, or visually inspect a rendered document, PDFs, slide decks, books, reports, brochures, or HTML pages. Triggers on phrases like "check this PDF for glitches," "review my deck," "proof this report," "is this ready to send?", "visual QA," "does this look right?", or any time the user produces a rendered artefact and wants someone to look at it carefully. Catches clipped content, overflow, broken layout, typographic problems (orphans, hyphenation, dash policy), brand drift, and consistency issues across pages. Use proactively after the user generates or modifies a PDF/deck/report.
 license: MIT
 metadata:
-  version: "2.2.2"
+  version: "2.2.3"
 ---
 
 # Visual Review
@@ -259,7 +259,7 @@ Load `references/checklist-core.md` now. Load `references/checklist-forms.md` fo
 | Tier 2, typography | FIX IF TIME | FIX IF TIME | NOTE |
 | Tier 3, layout | NOTE | FIX IF TIME | NOTE |
 
-Use the table. Do not promote a finding outside its row. HOLD stays reserved for the problems listed in Phase 8: lost content, unembedded fonts, print resolution and bleed, and wrong facts. A user can downgrade a finding after reading the report.
+Use the table. Do not promote a finding outside its row. HOLD stays reserved for the problems listed in Phase 8: lost content, wrong facts, and, in print, unembedded fonts, low resolution or missing bleed, and any image below 150 ppi. A user can downgrade a finding after reading the report.
 
 **Enumeration pass.** For each page, list every anomaly first. For each one give the page and region in words, the category, an action estimate, and one concrete sentence. Then classify the list. Enumeration before classification keeps the sweep wide.
 
@@ -362,7 +362,7 @@ If the render method is text-only, place this line after the header:
 
 ### Buckets
 
-**HOLD, fix before sending.** The recipient would reject the document, or the document fails a hard standard. Use HOLD for lost content, unembedded fonts, low-resolution or missing bleed in print, and wrong facts.
+**HOLD, fix before sending.** The recipient would reject the document, or the document fails a hard standard. Use HOLD for lost content, wrong facts, and, in print, unembedded fonts, low resolution or missing bleed. An image below 150 ppi is HOLD on screen too.
 
 Context rules:
 

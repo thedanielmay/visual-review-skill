@@ -18,7 +18,7 @@ pdfimages -list "$PDF" >> "$OUT/metadata.txt"
 
 Apply these in Quick Pass and Full Review.
 
-- **Font not embedded.** Any text-bearing font without `emb: yes` is a HOLD finding. The document falls back to a substitute on another machine. Spacing shifts and columns can overflow.
+- **Font not embedded.** Any text-bearing font without `emb: yes` is a HOLD finding for print. For a screen PDF it is FIX IF TIME. The document falls back to a substitute on another machine. Spacing shifts and columns can overflow.
 - **Type 3 font.** A bitmapped font is a HOLD finding for print. Most presses reject it.
 - **Low-resolution raster.** An embedded image below 300 ppi at final print size is a HOLD finding for print. Fine line art needs 600 ppi. An image below 150 ppi is also a visual HOLD because it looks fuzzy on screen.
 - **Missing bleed in print.** A full-bleed page whose TrimBox matches the MediaBox has no bleed. Full-bleed art will be cropped to white edges after trimming. Require 3 mm or 0.125 in on all four sides, and 5 mm for a perfect-bound cover.

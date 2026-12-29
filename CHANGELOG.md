@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.2.3 - 2026-12-29
+
+- One rule for fonts that are not embedded: HOLD in print, FIX IF TIME in a screen PDF. The files disagreed before.
+- The HOLD lists name images below 150 ppi, which `references/print-preflight.md` already held.
+
 ## 2.2.2 - 2026-12-07
 
 - The version and tag gate now travels with the repo. `scripts/hooks/pre-commit` runs the agent-tools skills checker, and `scripts/install-hooks.sh` links it into `.git/hooks`, which a clone does not carry. `SKILLS_CHECK` points the hook at a copy of the checker kept elsewhere.
